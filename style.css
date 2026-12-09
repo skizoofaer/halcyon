@@ -514,8 +514,10 @@ footer {
 }
 
    nav {
-    width: 100%;
-    flex-wrap: wrap;
+    display: flex;
+    flex-wrap: nowrap;
+    width: max-content;
+    max-width: 100%;
     justify-content: center;
     gap: 0;
 }

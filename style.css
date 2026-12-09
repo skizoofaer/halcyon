@@ -88,8 +88,9 @@ header {
 /* НАВИГАЦИЯ */
 
 nav {
-    display: flex;
-    align-items: center;
+    width: 100%;
+    flex-wrap: wrap;
+    justify-content: center;
     gap: 0;
 
     padding: 3px 5px;
@@ -103,10 +104,10 @@ nav {
 }
 
 nav a {
-    color: var(--text);
-    text-decoration: none;
-    font-size: 14px;
-
+    padding: 8px 7px;
+    font-size: 11px;
+    white-space: nowrap;
+    
     padding: 9px 12px;
     border-radius: 30px;
 
